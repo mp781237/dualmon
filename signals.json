@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-02",
+  "updated": "2026-12-02",
   "strategies": [
     {
       "id": "S1",
@@ -30,15 +30,15 @@
     {
       "id": "S3",
       "name": "加速雙動能",
-      "pick": "VOO",
+      "pick": "TLT",
       "assets": [
         "VOO",
         "VSS",
         "TLT",
         "BIL"
       ],
-      "mode": "attack",
-      "modeLabel": "進攻 +2.11%"
+      "mode": "bond",
+      "modeLabel": "債券避險"
     },
     {
       "id": "S4",
@@ -56,14 +56,14 @@
     {
       "id": "S5",
       "name": "VAA 攻擊型",
-      "pick": "IEF",
+      "pick": "BIL",
       "assets": [
         "VOO",
         "VXUS",
         "VWO",
         "BND"
       ],
-      "mode": "bond",
+      "mode": "defense",
       "modeLabel": "防禦模式"
     }
   ],
@@ -73,47 +73,47 @@
     "rows": [
       {
         "ticker": "VOO",
-        "m1": -0.008632,
-        "m3": 0.014486,
-        "m6": 0.057593,
-        "m12": 0.120844,
-        "score": 0.021149,
-        "winner": true
+        "m1": -0.03162,
+        "m3": -0.043014,
+        "m6": -0.027255,
+        "m12": 0.083036,
+        "score": -0.033963,
+        "winner": false
       },
       {
         "ticker": "QQQ",
-        "m1": -0.066615,
-        "m3": 0.00468,
-        "m6": 0.036285,
-        "m12": 0.102793,
-        "score": -0.00855,
+        "m1": -0.046836,
+        "m3": -0.080814,
+        "m6": -0.106663,
+        "m12": 0.067812,
+        "score": -0.078104,
         "winner": false
       },
       {
         "ticker": "VSS",
-        "m1": -0.046377,
-        "m3": -0.014566,
-        "m6": -0.056618,
-        "m12": 0.072598,
-        "score": -0.039187,
+        "m1": -0.033029,
+        "m3": -0.104133,
+        "m6": -0.104265,
+        "m12": 0.027071,
+        "score": -0.080476,
         "winner": false
       },
       {
         "ticker": "TLT",
-        "m1": 0.056436,
-        "m3": 0.006891,
-        "m6": -0.021751,
-        "m12": -0.051543,
-        "score": 0.013859,
+        "m1": 0.00016,
+        "m3": -0.000271,
+        "m6": -0.026786,
+        "m12": -0.053968,
+        "score": -0.008966,
         "winner": false
       },
       {
         "ticker": "BIL",
-        "m1": 0.003535,
-        "m3": 0.009176,
-        "m6": 0.018559,
-        "m12": 0.036638,
-        "score": 0.010423,
+        "m1": 0.003042,
+        "m3": 0.009451,
+        "m6": 0.018425,
+        "m12": 0.03681,
+        "score": 0.010306,
         "winner": false
       }
     ]
@@ -122,49 +122,49 @@
     "attack": [
       {
         "ticker": "VOO",
-        "score": 0.1904,
+        "score": -0.523,
         "winner": false
       },
       {
         "ticker": "VXUS",
-        "score": -0.3356,
+        "score": -0.6896,
         "winner": false
       },
       {
         "ticker": "VWO",
-        "score": -1.0596,
+        "score": -0.5761,
         "winner": false
       },
       {
         "ticker": "BND",
-        "score": 0.2762,
+        "score": -0.0167,
         "winner": false
       }
     ],
     "defense": [
       {
         "ticker": "LQD",
-        "score": 0.2189,
+        "score": -0.1027,
         "winner": false
       },
       {
         "ticker": "IEF",
-        "score": 0.3194,
-        "winner": true
+        "score": -0.0288,
+        "winner": false
       },
       {
         "ticker": "SHY",
-        "score": 0.1685,
+        "score": 0.0654,
         "winner": false
       },
       {
         "ticker": "BIL",
-        "score": 0.1529,
-        "winner": false
+        "score": 0.148,
+        "winner": true
       }
     ],
     "pickLabel": "防禦模式 · 最強標的",
     "pickReason": "攻擊資產有負值，切防禦",
-    "pick": "IEF"
+    "pick": "BIL"
   }
 }
